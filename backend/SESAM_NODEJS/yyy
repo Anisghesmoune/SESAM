@@ -1,0 +1,7 @@
+npm install express
+npm instal xpress-session
+npm instal sqlite3
+npm instal body-parser
+npm instal dgram
+npm instal axios
+

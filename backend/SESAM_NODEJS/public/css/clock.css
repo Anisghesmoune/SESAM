@@ -1,0 +1,37 @@
+.card-body {
+  background: rgba(0, 0, 0, 0.1);
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  padding: 1em;
+  text-align: center;
+}
+
+#date, .unit {
+  background: inherit;
+}
+
+#date {
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+
+#clock {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.unit {
+  background: linear-gradient(#aaa, #777);
+  border-radius: 15px;
+  box-shadow: 0 2px 2px #444;
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-size: 2em;
+  height: 20%;
+  line-height: 30px;
+  margin: 0 0px;
+  text-align: center;
+  text-shadow: 0 2px 2px #666;
+  width: 23%;
+}
